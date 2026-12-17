@@ -10,23 +10,23 @@
 
 ### Поды до масштабирования
 
-![pods](docker_version.png)
+![pods](pods_o_wide.png)
 
 ### Поды после масштабирования до 2 реплик
 
-![pods](docker_version.png)
+![pods](poda_wide.png)
 
 ### Service
 
 Манифест: [task1-service.yaml](task1-service.yaml)
 
-![скриншот kubectl get svc](docker_version.png)
+![скриншот kubectl get svc](task1_service.png)
 
 ### Проверка curl из отдельного пода
 
 Манифест: [task1-test-pod.yaml](task1-test-pod.yaml)
 
-![скриншот curl](docker_version.png)
+![скриншот curl](test_multitool.png)
 
 ## Задание 2. Deployment с Init-контейнером
 
@@ -34,7 +34,7 @@
 
 ### Под до запуска Service
 
-![скриншот Init:0/1, логи init-контейнера](docker_version.png)
+![скриншот Init:0/1, логи init-контейнера](get_pods.png)
 
 ### Service
 
@@ -42,5 +42,5 @@
 
 ### Под после запуска Service
 
-![скриншот Running 1/1, логи init-контейнера](docker_version.png)
+![скриншот Running 1/1, логи init-контейнера](logs.png)
 
