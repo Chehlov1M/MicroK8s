@@ -10,11 +10,11 @@
 
 ### Поды до масштабирования
 
-![poods](docker_version.png)
+![pods](docker_version.png)
 
 ### Поды после масштабирования до 2 реплик
 
-![poods](docker_version.png)
+![pods](docker_version.png)
 
 ### Service
 
